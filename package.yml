@@ -19,7 +19,7 @@ upstream:
   # tarball's Last-Modified header is the release date.
   pattern: 'href="wireshark-(\d+\.\d*[02468]\.\d+)\.tar\.xz"'
   versioning: semver
-  version: 5.0.0
+  version: 5.0.1
   artifact:
     url: https://www.wireshark.org/download/src/all-versions/wireshark-{version}.tar.xz
     # SIGNATURES is a clearsigned list of hashes; Wireshark signs no tarball
@@ -28,7 +28,7 @@ upstream:
       url: https://www.wireshark.org/download/src/all-versions/SIGNATURES-{version}.txt
       algorithm: sha256
     signature: https://www.wireshark.org/download/src/all-versions/SIGNATURES-{version}.txt
-    sha256: 59d896be406d75f1d2e43d461f9804ffcba6218242a8a1fd4bb2cfda3f1e2b8a
+    sha256: 5be0b0432a0d9db9a178d71ac3f58b7fc6b53471bfcbdd18be93d4caf79aa251
 image:
   entrypoint: [tshark]
   cmd: [--help]
