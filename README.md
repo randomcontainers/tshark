@@ -189,7 +189,7 @@ Wireshark does not sign its tarballs. It publishes `SIGNATURES-<version>.txt`, a
 
 ## Updates
 
-The project checks the stable releases listed on [wireshark.org/download/src](https://www.wireshark.org/download/src/) every 15 minutes. Development releases, which have an odd minor version such as 4.7, are skipped. A release is picked up once its tarball is 24 hours old and its `SIGNATURES` file is on wireshark.org. The tarball is checked against the SHA-256 listed there, the new version and the tarball's SHA-256 are committed to `package.yml`, and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built.
+The project checks the stable releases listed on [wireshark.org/download/src](https://www.wireshark.org/download/src/) several times a day. Development releases, which have an odd minor version such as 4.7, are skipped. A release is picked up once its tarball is 24 hours old and its `SIGNATURES` file is on wireshark.org. The tarball is checked against the SHA-256 listed there, the new version and the tarball's SHA-256 are committed to `package.yml`, and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built.
 
 The images of the current version are also rebuilt when the Ubuntu or Alpine base image changes, the default ones when a new tcpdump image is published, and all of them at least every 7 days, so distro security fixes, including those for libpcap and GnuTLS, reach the current tags.
 
